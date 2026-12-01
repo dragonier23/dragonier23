@@ -14,5 +14,5 @@ Here's today's XKCD comic:
 ```
 
 <!-- XKCD -->
-![Tiny Squirrels](https://imgs.xkcd.com/comics/tiny_squirrels.png)
+![Home Advice](https://imgs.xkcd.com/comics/home_advice.png)
 <!-- END XKCD -->
