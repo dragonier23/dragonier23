@@ -14,5 +14,5 @@ Here's today's XKCD comic:
 ```
 
 <!-- XKCD -->
-![Home Advice](https://imgs.xkcd.com/comics/home_advice.png)
+![Dark Water](https://imgs.xkcd.com/comics/dark_water.png)
 <!-- END XKCD -->
