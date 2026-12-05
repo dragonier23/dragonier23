@@ -14,5 +14,5 @@ Here's today's XKCD comic:
 ```
 
 <!-- XKCD -->
-![Dark Water](https://imgs.xkcd.com/comics/dark_water.png)
+![Canal Construction](https://imgs.xkcd.com/comics/canal_construction.png)
 <!-- END XKCD -->
