@@ -14,5 +14,5 @@ Here's today's XKCD comic:
 ```
 
 <!-- XKCD -->
-![Canal Construction](https://imgs.xkcd.com/comics/canal_construction.png)
+![Metacleaner](https://imgs.xkcd.com/comics/metacleaner.png)
 <!-- END XKCD -->
