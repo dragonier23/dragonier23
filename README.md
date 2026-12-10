@@ -14,5 +14,5 @@ Here's today's XKCD comic:
 ```
 
 <!-- XKCD -->
-![Metacleaner](https://imgs.xkcd.com/comics/metacleaner.png)
+![Restrictions](https://imgs.xkcd.com/comics/restrictions.png)
 <!-- END XKCD -->
