@@ -14,5 +14,5 @@ Here's today's XKCD comic:
 ```
 
 <!-- XKCD -->
-![Restrictions](https://imgs.xkcd.com/comics/restrictions.png)
+![Bank Exchange](https://imgs.xkcd.com/comics/bank_exchange.png)
 <!-- END XKCD -->
