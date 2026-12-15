@@ -14,5 +14,5 @@ Here's today's XKCD comic:
 ```
 
 <!-- XKCD -->
-![Bank Exchange](https://imgs.xkcd.com/comics/bank_exchange.png)
+![Helicopter Tree Trimming](https://imgs.xkcd.com/comics/helicopter_tree_trimming.png)
 <!-- END XKCD -->
