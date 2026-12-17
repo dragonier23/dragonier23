@@ -14,5 +14,5 @@ Here's today's XKCD comic:
 ```
 
 <!-- XKCD -->
-![Helicopter Tree Trimming](https://imgs.xkcd.com/comics/helicopter_tree_trimming.png)
+![Internet Friends](https://imgs.xkcd.com/comics/internet_friends.png)
 <!-- END XKCD -->
