@@ -14,5 +14,5 @@ Here's today's XKCD comic:
 ```
 
 <!-- XKCD -->
-![Internet Friends](https://imgs.xkcd.com/comics/internet_friends.png)
+![Monthly](https://imgs.xkcd.com/comics/monthly.png)
 <!-- END XKCD -->
