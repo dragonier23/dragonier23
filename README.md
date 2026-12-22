@@ -14,5 +14,5 @@ Here's today's XKCD comic:
 ```
 
 <!-- XKCD -->
-![Monthly](https://imgs.xkcd.com/comics/monthly.png)
+![Landing Rockets](https://imgs.xkcd.com/comics/landing_rockets.png)
 <!-- END XKCD -->
