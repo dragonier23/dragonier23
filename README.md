@@ -14,5 +14,5 @@ Here's today's XKCD comic:
 ```
 
 <!-- XKCD -->
-![Observatory](https://imgs.xkcd.com/comics/observatory.png)
+![Triple Slit Experiment](https://imgs.xkcd.com/comics/triple_slit_experiment.png)
 <!-- END XKCD -->
